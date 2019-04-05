@@ -1,20 +1,21 @@
-Welcome to the EmployeeReview wiki!
+## Welcome to the EmployeeReview wiki!
 
-1. Existing functionalities in web client - EmployeeReview.Web.
+### 1. Existing functionalities in web client - EmployeeReview.Web.
 
-**Registration**
+### Registration
+
 
 ![Register](https://github.com/slapadominik/EmployeeReview/blob/ER-08/images/registration.png)
 
-**Login**
+### Login
 
 ![login](https://github.com/slapadominik/EmployeeReview/blob/ER-08/images/login.png)
 
-**Profile**
+### Profile
 
 ![profile](https://github.com/slapadominik/EmployeeReview/blob/ER-08/images/profile.png)
 
-**Edit profile**
+### Edit profile
 ![edit-profile](https://github.com/slapadominik/EmployeeReview/blob/ER-08/images/edit_profile.png)
 
 
