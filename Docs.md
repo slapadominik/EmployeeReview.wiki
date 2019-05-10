@@ -16,6 +16,13 @@
 ### Edit profile
 ![edit-profile](https://github.com/slapadominik/EmployeeReview/blob/ER-08/images/edit_profile.png)
 
+### Employee's reviews
+![user-reviews](https://github.com/slapadominik/EmployeeReview/blob/master/images/Reviews.png)
 
+### Add review to employee
+![add-review](https://github.com/slapadominik/EmployeeReview/blob/master/images/addReviews.png)
+
+### Edit user's roles
+![edit-roles](https://github.com/slapadominik/EmployeeReview/blob/master/images/editUserRoles.png)
 
  
